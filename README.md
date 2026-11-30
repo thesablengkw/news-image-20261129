@@ -1,8 +1,8 @@
 # news-image-20261129-s1
 
 [![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
-[![rank](https://make.fun/badge/news-image-20261129/thesablengkw/news-image-20261129-s1/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
-[![reward](https://make.fun/badge/news-image-20261129/thesablengkw/news-image-20261129-s1/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/thesablengkw/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/thesablengkw/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
 One image summing up the world news of **Sunday 29 November 2026**: a 1024×1024 broadsheet drawn programmatically with Pillow — 13 story cards (3 heroes + 10 secondary) plus an 8-line wire, 21 stories, all verified against the day's wire reporting (FACTS-S1.md, which supersedes the intake notes with 10 corrections, including Sunday-only Ukraine drone figures 140/101, the Gaza card re-anchored on the Sunday clinic shutdown, floods in "five provinces", and OPEC+ failing to agree on 2027 quotas). Locked archetype v43 iter2: hero headlines 35px serif bold with literal 84px illustration bands (Spain ballot box + flag + seat bars PP 132 / PSOE 116 / Vox 52; Hormuz supertanker + mine + fire; Myanmar jets over a wedding venue with market and school), secondary headlines 24px serif bold in a 4+3+3 grid, dotted world map with all 13 stories pinned, UTC timeline, DATE CHECK, HOW SURE legend, wire, footer. Zero overflows, 300px survival 3/3 heroes + 10/10 secondaries.
 
